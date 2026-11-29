@@ -1058,6 +1058,6 @@
 "2026-11-25":{"mean":40,"min":32,"max":46,"hours":24,"precip":null,"complete":true},
 "2026-11-26":{"mean":48,"min":44.6,"max":53.6,"hours":24,"precip":0.18,"complete":true},
 "2026-11-27":{"mean":50.5,"min":44.6,"max":55.4,"hours":24,"precip":null,"complete":true},
-"2026-11-28":{"mean":48.7,"min":44.1,"max":55,"hours":24,"precip":null,"complete":true},
-"2026-11-29":{"mean":45.1,"min":42.8,"max":48,"hours":4,"precip":null,"complete":false}
+"2026-11-28":{"mean":48.7,"min":44.1,"max":55,"hours":24,"precip":0,"complete":true},
+"2026-11-29":{"mean":45.9,"min":37.4,"max":55.4,"hours":14,"precip":0,"complete":false}
 }
