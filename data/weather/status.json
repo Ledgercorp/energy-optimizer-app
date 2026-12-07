@@ -4,25 +4,25 @@
   "iem": "ILG",
   "name": "Wilmington airport (KILG)"
  },
- "updatedAt": "2026-12-06T23:25:09.626Z",
- "lastSnapshotAt": "2026-12-06T23:25:09.626Z",
+ "updatedAt": "2026-12-07T08:26:24.501Z",
+ "lastSnapshotAt": "2026-12-07T08:26:24.501Z",
  "lastObservation": {
-  "key": "2026-12-06T23:00Z",
-  "t": 51.8,
-  "rh": 87.5,
+  "key": "2026-12-07T07:00Z",
+  "t": 57,
+  "rh": 96.2,
   "wind": 9.2,
-  "precip": null,
-  "at": "2026-12-06T23:00:00.000Z",
+  "precip": 0.07,
+  "at": "2026-12-07T06:51:00.000Z",
   "src": "nws"
  },
- "hours": 25361,
- "days": 1053,
+ "hours": 25369,
+ "days": 1054,
  "coverageFrom": "2024-01-01T01:00Z",
  "missingLast10Days": 0,
  "added": {
   "nws": {
-   "added": 6,
-   "updated": 15
+   "added": 8,
+   "updated": 14
   },
   "iem": null
  },
