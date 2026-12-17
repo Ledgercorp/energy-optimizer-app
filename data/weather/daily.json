@@ -1077,5 +1077,5 @@
 "2026-12-14":{"mean":54.3,"min":44.6,"max":64.4,"hours":24,"precip":0.03,"complete":true},
 "2026-12-15":{"mean":60.3,"min":48.2,"max":66,"hours":24,"precip":0.12,"complete":true},
 "2026-12-16":{"mean":42,"min":35.6,"max":46.9,"hours":23,"precip":0,"complete":true},
-"2026-12-17":{"mean":32.3,"min":30.2,"max":34,"hours":6,"precip":0,"complete":false}
+"2026-12-17":{"mean":33.5,"min":28.4,"max":42.8,"hours":12,"precip":0,"complete":false}
 }
