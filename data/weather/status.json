@@ -4,34 +4,32 @@
   "iem": "ILG",
   "name": "Wilmington airport (KILG)"
  },
- "updatedAt": "2026-12-26T00:10:00.436Z",
- "lastSnapshotAt": "2026-12-25T19:55:17.781Z",
+ "updatedAt": "2026-12-26T06:05:06.341Z",
+ "lastSnapshotAt": "2026-12-26T06:05:06.341Z",
  "lastObservation": {
-  "key": "2026-12-26T00:00Z",
-  "t": 35.6,
-  "rh": 44,
-  "wind": 10.4,
-  "precip": null,
-  "at": "2026-12-25T23:55:00.000Z",
-  "src": "nws"
+  "key": "2026-12-26T06:00Z",
+  "t": 34,
+  "rh": 47.2,
+  "wind": 9.2,
+  "precip": 0,
+  "at": "2026-12-26T05:51:00.000Z",
+  "src": "iem"
  },
- "hours": 25817,
+ "hours": 25823,
  "days": 1073,
  "coverageFrom": "2024-01-01T01:00Z",
  "missingLast10Days": 1,
  "added": {
   "nws": {
    "added": 5,
-   "updated": 12
+   "updated": 5
   },
   "iem": {
-   "added": 0,
-   "updated": 0
+   "added": 1,
+   "updated": 3
   }
  },
- "errors": [
-  "IEM 2026-12-17: mesonet.agron.iastate.edu: fetch failed"
- ],
+ "errors": [],
  "sources": {
   "observations": "NWS api.weather.gov (KILG) with Iowa Environmental Mesonet ASOS archive for backfill/gaps",
   "forecast": "NWS hourly forecast"
