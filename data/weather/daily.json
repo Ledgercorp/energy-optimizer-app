@@ -1093,5 +1093,5 @@
 "2026-12-30":{"mean":37.9,"min":31,"max":45,"hours":24,"precip":0.02,"complete":true},
 "2026-12-31":{"mean":35.1,"min":25,"max":46.9,"hours":24,"precip":0,"complete":true},
 "2027-01-01":{"mean":34.3,"min":21.2,"max":46.4,"hours":24,"precip":null,"complete":true},
-"2027-01-02":{"mean":36.3,"min":35.6,"max":37,"hours":2,"precip":null,"complete":false}
+"2027-01-02":{"mean":36.9,"min":35.6,"max":37.9,"hours":10,"precip":null,"complete":false}
 }
